@@ -1,0 +1,19 @@
+{
+  "name": "ecommerce",
+  "private": true,
+  "workspaces": [
+    "./server"
+  ],
+  "scripts": {
+    "dev": "bun --filter ./server dev",
+    "build": "bun --filter ./server build",
+    "start": "bun --filter ./server start",
+    "fmt": "oxfmt --write",
+    "lint": "oxlint --fix"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.28.0",
+    "oxlint": "^1.43.0",
+    "typescript": "^5.9.3"
+  }
+}
